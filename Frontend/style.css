@@ -97,3 +97,4 @@ a.card:hover{transform:translateY(-6px)}
 .note.red{background:var(--cherry);color:var(--cream)}
 .note.dark{background:var(--wine);color:var(--blush);border:2px dashed var(--cherry)}
 .signoff{text-align:center;font-family:var(--display);font-variation-settings:'SOFT' 100,'WONK' 1;font-size:1.7rem;padding:3rem 0 1rem}
+
